@@ -1,0 +1,22 @@
+# Checklists
+
+## Update
+> Only relevant for maintainers
+
+ - [ ] Download new version ("new.apk")
+ - [ ] Rename old version to "old.apk"
+ - [ ] Run "update.sh"
+ - [ ] Get a coffee
+ - [ ] Change rename limit of inner repo ("disass")
+ - [ ] Rerun merge ("git merge master")
+ - [ ] Fix merge conflicts
+ - [ ] generate new ids
+ - [ ] generate monke.patch
+ - [ ] commit, remove disass, run initworkspace
+ - [ ] fix errors if any occur
+ - [ ] test app
+ - [ ] update base version in README
+ - [ ] update version in AndroidManifest.xml (both in readable and number version)
+ - [ ] update version on settings page
+ - [ ] add new link to workflow
+ - [ ] merge and release
