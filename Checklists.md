@@ -1,6 +1,7 @@
 # Checklists
 
 ## New Pull Request
+ - [ ] My change builds
  - [ ] I tested my change
  - [ ] I use the "bttv_" prefix for all resources I propose
  - [ ] When adding a string I also added it to the `bttv.Res.strings` Enum and `res/values/strings.xml` (in `mod`) and `res/values/public.xml` (in `disass`)
