@@ -1,5 +1,12 @@
 # Checklists
 
+## New Pull Request
+ - [ ] I tested my change
+ - [ ] I use the "bttv_" prefix for all resources I propose
+ - [ ] If my change is significant enough, I added it to the CHANGELOG.md under `master`
+ - [ ] I'll add myself and everyone else who contributed to this change to the contributors list using [all-contributors](https://allcontributors.org/docs/en/bot/usage)
+
+
 ## Update
 > Only relevant for maintainers
 
