@@ -23,6 +23,7 @@
  - [ ] generate monke.patch
  - [ ] commit, remove disass, run initworkspace
  - [ ] fix errors if any occur
+ - [ ] install new Twitch Apk on emulator
  - [ ] test app
  - [ ] update base version in README
  - [ ] update version in AndroidManifest.xml (both in readable and number version)
