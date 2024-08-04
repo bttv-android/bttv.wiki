@@ -20,7 +20,7 @@
  - [ ] Rerun merge ("git merge master")
  - [ ] Fix merge conflicts
  - [ ] generate new ids ([`build-companion`](https://github.com/bttv-android/build-companion/)`ids <path/to/public.xml>`)
- - [ ] generate monke.patch
+ - [ ] generate patches (`genmonke`)
  - [ ] commit, remove disass, run initworkspace
  - [ ] fix errors if any occur
  - [ ] install new Twitch Apk on emulator
