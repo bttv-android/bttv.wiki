@@ -19,7 +19,7 @@
  - [ ] Change rename limit of inner repo ("disass")
  - [ ] Rerun merge ("git merge master")
  - [ ] Fix merge conflicts
- - [ ] generate new ids
+ - [ ] generate new ids ([`build-companion`](https://github.com/bttv-android/build-companion/)`ids <path/to/public.xml>`)
  - [ ] generate monke.patch
  - [ ] commit, remove disass, run initworkspace
  - [ ] fix errors if any occur
